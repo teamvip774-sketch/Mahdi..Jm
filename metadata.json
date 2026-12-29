@@ -1,0 +1,6 @@
+{
+  "name": "JAMAATNA SHOOT ROOM",
+  "description": "مساحة عمل خاصة ومشتركة لتنظيم وتصوير وتوثيق بيت العود لصالح مشروع لعبة JAMAATNA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

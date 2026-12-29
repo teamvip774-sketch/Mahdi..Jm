@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #F6F7F4;
+  --color-sheet: #FFFFFF;
+  --color-linen: #EDF0EB;
+  --color-linen-deep: #E3E8E0;
+  --color-rule: #DCE2D9;
+  --color-rule-strong: #C4CEC0;
+  --color-ink: #1B2825;
+  --color-ink-soft: #435450;
+  --color-ink-muted: #62736F;
+  --color-teal: #1D6472;
+  --color-teal-deep: #154E5A;
+  --color-teal-wash: #E3EFF1;
+  --color-sage: #226A4A;
+  --color-sage-wash: #E5F2EC;
+  --color-ochre: #94620E;
+  --color-ochre-wash: #FAF2E1;
+  --color-blueprint: #1E5C8A;
+  --color-blueprint-wash: #E6F0F8;
+  --color-berry: #9B2C3C;
+  --color-berry-wash: #F9E8EB;
+  --font-sans: "Tajawal", system-ui, -apple-system, sans-serif;
+  --font-display: "Fraunces", "Amiri", Georgia, serif;
+  --font-mono: "JetBrains Mono", "Tajawal", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #F6F7F4;
+    color: #1B2825;
+    font-family: var(--font-sans);
+    text-rendering: optimizeLegibility;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #F6F7F4;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #C9D2C5;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #A9B6A4;
+  }
+
+  input,
+  textarea,
+  select {
+    color-scheme: light;
+  }
+
+  :focus-visible {
+    outline: 2px solid #1D6472;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.atelier-grid {
+  background-color: #F6F7F4;
+  background-image:
+    linear-gradient(to right, rgba(27, 40, 37, 0.032) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(27, 40, 37, 0.032) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.notebook-paper {
+  background-color: #FFFFFF;
+  background-image: linear-gradient(to bottom, transparent 31px, rgba(29, 100, 114, 0.055) 32px);
+  background-size: 100% 32px;
+}
+
+.frame-corners {
+  position: relative;
+}
+.frame-corners::before,
+.frame-corners::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-color: #1D6472;
+  opacity: 0.45;
+  pointer-events: none;
+}
+.frame-corners::before {
+  top: 10px;
+  inset-inline-start: 10px;
+  border-top: 1.5px solid;
+  border-inline-start: 1.5px solid;
+}
+.frame-corners::after {
+  bottom: 10px;
+  inset-inline-end: 10px;
+  border-bottom: 1.5px solid;
+  border-inline-end: 1.5px solid;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
